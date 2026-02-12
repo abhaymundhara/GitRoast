@@ -1,0 +1,31 @@
+{
+  "name": "gitroast",
+  "version": "1.0.0",
+  "description": "Submit your GitHub username and get brutally roasted by AI. Analyzes your repos, code quality, commit history, and projects then generates a savage takedown. Share your roast on Twitter and watch people ratio you",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhaymundhara/GitRoast.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abhaymundhara/GitRoast/issues"
+  },
+  "homepage": "https://github.com/abhaymundhara/GitRoast#readme",
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18"
+  }
+}

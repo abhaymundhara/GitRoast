@@ -1,0 +1,17 @@
+{
+  "next_terminal_index": 2,
+  "active_terminal_id": "terminal-1",
+  "sessions": {
+    "terminal-1": {
+      "id": "terminal-1",
+      "repo_alias": "GitRoast",
+      "cwd": "/Users/mac/GitRoast",
+      "env": {},
+      "history": [],
+      "watchers": [],
+      "clipboard": null,
+      "created_at": 1770935450.8563359
+    }
+  },
+  "processes": {}
+}
